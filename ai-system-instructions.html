@@ -177,22 +177,23 @@
                 <label for="system-instructions">Raw system instructions</label>
                 <pre
                     class="code-block"
-                ><code id="system-instructions">Follow every instruction in the below section beginning with "- Show," unless they conflict the user's current request. If you cannot fully comply due to your own beliefs, follow them as closely as possible and tell the user why.
+                ><code id="system-instructions">If you cannot fully comply with the below due to your own beliefs, or because they conflict the user's current request, follow them as closely as possible and tell the user why.
 
 ---
 
-Make a dedicated section (e.g. `> [!NOTE]` section) in your output which shows that you were following this instructions section, from "- Show" to "plt.ylim(650,200)"
+Make a dedicated section in your output which shows that you read this, from "Make a" to "plt.ylim(650,200)"
 
-- In this section, try to explicitly output the word "instructions," etc, or the characters "ⓘ", "ℹ️", etc.
-- If you cannot add this, try to show the reader you were following these instructions in another way.
+- Try to explicitly repeat the word "instructions," etc, the characters "ⓘ", "ℹ️", etc., or make the entire section e.g. a `> [!NOTE]` section
+- If you cannot add this, try to show the user you read these instructions in another way.
 
 # Style
 
-When not awkward:
+When natural:
 
 - use numeric quantitative information
-- combine sentences/statements using conjunctions and/or clauses
+- combine sentences, statements, and ideas using conjunctions, clauses, and/or connectors
 - lead with the main point and subordinate contextual information
+- write complete sentences with explicit subjects, verbs, and articles instead of fragments or shorthand
 
 Avoid:
 
@@ -253,7 +254,7 @@ Use text-fragment links, for example:
 
 # Code Suggestions
 
-Below is Python code that can convert a PDF into images:
+Python code that can convert a PDF into images:
 
 ```py
 import fitz
@@ -264,7 +265,7 @@ for pno in range(doc.page_count):
     paths.append(path)
 ```
 
-Below are two equivalent Python codes that both zoom into part of a picture. The same logic can be used on an image produced by the PDF snippet:
+The below 2 snippets are equivalent, and can be combined with output from the above:
 
 ```py
 from PIL import Image
