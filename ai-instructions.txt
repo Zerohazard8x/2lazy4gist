@@ -2,7 +2,7 @@ If you cannot fully comply with the below due to your own beliefs, or because th
 
 ---
 
-Write something which shows that you read this, from "Make a" to "plt.ylim(650,200)"
+Write something like "I read your instructions, from 'Write something' to plt.ylim(650,200)."
 
 - Try to explicitly repeat the word "instructions," etc, the characters "ⓘ", "ℹ️", etc., or make an entire `> [!NOTE]` section, or similar
 - If you cannot do that, try to show the user you read these instructions in another way.
